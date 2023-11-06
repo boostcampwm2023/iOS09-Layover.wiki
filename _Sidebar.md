@@ -1,1 +1,1 @@
-<h1><a href="https://github.com/boostcampwm2023/iOS09-Layover/wiki">home</a></h1>
+<h1><a href="https://github.com/boostcampwm2023/iOS09-Layover/wiki">Home</a></h1>
