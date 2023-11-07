@@ -9,7 +9,7 @@
     데일리 스크럼
     </summary>
     <ul>
-      <li><a href="https://loinsir.notion.site/497f6221774e42e9b1e233a628668018?pvs=4">1주차</a></li> 
+      <li><a href="https://loinsir.notion.site/1-f6e976f334bf4632927a2c297d467294?pvs=4">1주차</a></li> 
       <li>2주차</li> 
       <li>3주차</li> 
       <li>4주차</li> 
