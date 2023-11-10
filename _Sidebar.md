@@ -1,4 +1,4 @@
-## [Home](https://github.com/boostcampwm2023/iOS09-Layover/wiki)
+# [Home](https://github.com/boostcampwm2023/iOS09-Layover/wiki)
 
 ### 🗒️ 백로그
 ##### [백로그](https://loinsir.notion.site/8f49fa384c8745bebf8a8831431d665d?v=a5a36d0868904598a38668d7f1473267&pvs=4)
