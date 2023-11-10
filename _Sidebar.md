@@ -2,7 +2,6 @@
 
 <h2>🗒️ 백로그</h2>
 <a href="https://loinsir.notion.site/8f49fa384c8745bebf8a8831431d665d?v=a5a36d0868904598a38668d7f1473267&pvs=4">백로그</a>
-<hr>
 <h2>미팅 기록</h2>
   <details>
     <summary>
