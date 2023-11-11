@@ -1,12 +1,10 @@
-# Layover
+# 🪐 Layover 👨‍🚀
+## 내 여정의 경유지들을 기록하다, 위치기반 숏폼 플랫폼
+> boostcamp | team iOS09<br>
+개발기간: 2023.11 ~ ing
 
 ![small preview](https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/ef7347ee-9288-45e8-bc9e-d706eaa232ae)
 
-> 내 여정의 경유지들을 기록하다 🧑‍🚀👩‍🚀👨‍🚀
->
-> 위치기반 숏폼 플랫폼
->
-> 개발기간: 2023.11 ~ ing
 
 ## 👨‍👩‍👧‍👦 팀원 소개
 ### Team 코드폭격기 ✈️
@@ -36,11 +34,16 @@
             <td><a href="https://github.com/whipbaek">@whipbaek</a></td>
         </tr>
         <tr>
-            <td>환1에요,,ㅎ</td>
-            <td>콩이에요,,ㅎ</td>
-            <td>웅이에요,,ㅎ</td>
-            <td>환2에요,,,,,,ㅎ</td>
-            <td>몰?루</td>
+            <td>I’m gatsby
+데이지, 이젠 다 끝났어. 그런건 이제 중요하지 않아. 
+저 사람한테 진실을 말해줘. 사랑한 적 없다고.</td>
+            <td>충성! 소녀전선 입대를 명 받았습니다</td>
+            <td>너무 강한 말은 쓰지마.
+약해 보이니까.</td>
+            <td>이 악물어라 최강... 
+내 최약은 좀 아플거다...</td>
+            <td>물지 못 한다면,
+이를 드러내지마라</td>
         </tr>
         <tr>
             <td width="200"><b>Write Reasonable Code!</b><br/>이유 있는 코드를 작성하기</td>
