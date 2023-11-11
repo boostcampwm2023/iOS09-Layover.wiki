@@ -1,7 +1,7 @@
 # Layover
 <img src="https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/2e984ce6-c9eb-483b-91ec-935ba285dfe9" width=25%>
 
-## 팀원 소개
+## 👨‍👩‍👧‍👦 팀원 소개
 ### Team 코드폭격기 ✈️
 <table align=center>
     <thead>
@@ -44,3 +44,8 @@
         </tr>
     </tbody>
 </table>
+
+## 📏 그라운드 룰
+- [공통](https://loinsir.notion.site/51835aceabde449a82b56f7c15353a98)
+- [Git](https://github.com/boostcampwm2023/iOS09-Layover/wiki/Git-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [코드 컨벤션](https://loinsir.notion.site/0e53a550f2284b4f95cef4087104a96a?pvs=4)
