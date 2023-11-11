@@ -28,4 +28,4 @@
   </details>
 
 ### ⚒️ 기술
-[Dev Log](https://loinsir.notion.site/Dev-Log-346d2f9ee4c64869a7a25d350761c4a9?pvs=4)
+- [Dev Log](https://loinsir.notion.site/Dev-Log-346d2f9ee4c64869a7a25d350761c4a9?pvs=4)
