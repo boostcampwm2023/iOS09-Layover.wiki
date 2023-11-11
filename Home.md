@@ -45,6 +45,13 @@
             <td>물지 못 한다면,
 이를 드러내지마라</td>
         </tr>
+        <tr>
+            <td width="200"><b>Write Reasonable Code!</b><br/>이유 있는 코드를 작성하기</td>
+            <td width="200"><b>🏊‍♂️ DEEP DIVE</b><br/>함께 성장하기<br/>재밌게 하기<br/>꼼꼼한 코드리뷰<br/></td>
+            <td width="200">열심히 하기!</td>
+            <td width="200">과정을 즐기기</br>열린 자세로 학습</td>
+            <td width="200">영향을 주는 사람 되기 🎱</td>
+        </tr>
     </tbody>
 </table>
 
