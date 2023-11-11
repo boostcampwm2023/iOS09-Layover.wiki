@@ -8,7 +8,7 @@
 - #### [Git](https://github.com/boostcampwm2023/iOS09-Layover/wiki/Git-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - #### [코드 컨벤션](https://loinsir.notion.site/0e53a550f2284b4f95cef4087104a96a?pvs=4)
 ***
-## 👨‍👩‍👧‍👦 미팅 기록
+### 👨‍👩‍👧‍👦 미팅 기록
 <details>
   <summary>데일리 스크럼</summary>
     <ul>
@@ -26,3 +26,6 @@
     </summary>
     <a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">회고판 피그마</a>
   </details>
+
+### ⚒️ 기술
+[Dev Log](https://loinsir.notion.site/Dev-Log-346d2f9ee4c64869a7a25d350761c4a9?pvs=4)
