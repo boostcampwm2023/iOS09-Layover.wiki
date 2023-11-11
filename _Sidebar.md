@@ -5,7 +5,7 @@
 
 ***
 
-#### 미팅 기록
+### 미팅 기록
 <details>
   <summary>데일리 스크럼</summary>
     <ul>
