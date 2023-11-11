@@ -1,13 +1,12 @@
 # Layover
-<img src="https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/2e984ce6-c9eb-483b-91ec-935ba285dfe9" width=25%>
+
+![small preview](https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/ef7347ee-9288-45e8-bc9e-d706eaa232ae)
 
 > 내 여정의 경유지들을 기록하다 🧑‍🚀👩‍🚀👨‍🚀
 >
 > 위치기반 숏폼 플랫폼
 >
 > 개발기간: 2023.11 ~ ing
-
-![small preview](https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/ef7347ee-9288-45e8-bc9e-d706eaa232ae)
 
 ## 👨‍👩‍👧‍👦 팀원 소개
 ### Team 코드폭격기 ✈️
