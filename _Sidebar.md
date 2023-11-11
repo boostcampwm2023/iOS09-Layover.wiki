@@ -6,6 +6,7 @@
 ***
 
 ### 📏 그라운드 룰
+- #### [공통](https://loinsir.notion.site/51835aceabde449a82b56f7c15353a98?pvs=4)
 - #### [Git](https://github.com/boostcampwm2023/iOS09-Layover/wiki/Git-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 ***
