@@ -1,2 +1,46 @@
 # Layover
 <img src="https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/2e984ce6-c9eb-483b-91ec-935ba285dfe9" width=25%>
+
+## 팀원 소개
+
+<table align=center>
+    <thead>
+        <tr >
+            <th style="text-align:center;" >🍎 김인환</th>
+            <th style="text-align:center;" >🍎 안유경</th>
+            <th style="text-align:center;" >🍎 황지웅</th>
+            <th style="text-align:center;" >🌐 박지환</th>
+            <th style="text-align:center;" >🌐 백종인</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><img width="200" src="https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/3b3d1134-79f6-4b04-8ad3-78ffbc56dec9" /> </td>
+            <td><img width="200" src="https://avatars.githubusercontent.com/u/70168249?v=4" /></td>
+            <td><img width="200" src="https://avatars.githubusercontent.com/u/44396392?v=4" /></td>
+            <td><img width="200" src="https://avatars.githubusercontent.com/u/111403658?v=4" /></td>
+            <td><img width="200" src="https://avatars.githubusercontent.com/u/75191916?v=4" /></td>
+        </tr>
+        <tr>
+            <td><a href="https://github.com/loinsir">@loinsir</a></td>
+            <td><a href="https://github.com/anyukyung">@anyukyung</a></td>
+            <td><a                   href="https://github.com/chopmozzi">@chopmozzi</a></td>
+            <td><a href="https://github.com/hw-ani">@hw-ani</a></td>
+            <td><a href="https://github.com/whipbaek">@whipbaek</a></td>
+        </tr>
+        <tr>
+            <td>환1에요,,ㅎ</td>
+            <td>콩이에요,,ㅎ</td>
+            <td>웅이에요,,ㅎ</td>
+            <td>환2에요,,,,,,ㅎ</td>
+            <td>몰?루</td>
+        </tr>
+        <tr>
+            <td width="200"><b>Write Reasonable Code!</b><br/>이유 있는 코드를 작성하기</td>
+            <td width="200"><b>🏊‍♂️ DEEP DIVE</b><br/>함께 성장하기<br/>재밌게 하기<br/>꼼꼼한 코드리뷰<br/></td>
+            <td width="200">열심히 하기!</td>
+            <td width="200">과정을 즐기기</br>열린 자세로 학습</td>
+            <td width="200">영향을 주는 사람 되기 🎱</td>
+        </tr>
+    </tbody>
+</table>
