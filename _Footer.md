@@ -1,1 +1,1 @@
-Copyright ⓒ 2023 by Team 코드폭격기. All Rights Reserved
+Copyright ⓒ 2023 by Team 코드폭격기. All Rights Reserved.
