@@ -22,7 +22,7 @@
   </details>
   <details>
     <summary>스프린트 회의록</summary>
-    <a href="https://loinsir.notion.site/Sprint-Backlog-34b0707895a249a0a0d7c490a9a3e3dd?pvs=4">스프린트 회의록</a>
+    <a href="https://loinsir.notion.site/8f49fa384c8745bebf8a8831431d665d?v=525a8ef861f8411ca66601223f914c34&pvs=4">스프린트 회의록</a>
   </details>
   <details>
     <summary>
