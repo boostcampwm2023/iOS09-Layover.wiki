@@ -20,16 +20,20 @@
       <li>6주차</li> 
     </ul>
   </details>
-  <details>
-    <summary>스프린트 회의록</summary>
-    <a href="https://loinsir.notion.site/8f49fa384c8745bebf8a8831431d665d?v=525a8ef861f8411ca66601223f914c34&pvs=4">스프린트 회의록</a>
-  </details>
-  <details>
-    <summary>
-    회고판
-    </summary>
-    <a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">회고판 피그마</a>
-  </details>
+<details>
+  <summary>스프린트 회의록</summary>
+  <ul>
+      <li><a href="https://loinsir.notion.site/_2-c29ec2c0e2b5441991d3dcbfd32d081b?pvs=4">2주차</a></li> 
+      <li>3주차</li> 
+      <li>4주차</li> 
+      <li>5주차</li> 
+      <li>6주차</li> 
+  </ul>
+</details>
+<details>
+  <summary>회고판</summary>
+  <a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">회고판 피그마</a>
+</details>
 
 ### ⚒️ 기술
 - [Dev Log](https://loinsir.notion.site/Dev-Log-346d2f9ee4c64869a7a25d350761c4a9?pvs=4)
