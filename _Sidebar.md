@@ -31,8 +31,10 @@
   </ul>
 </details>
 <details>
-  <summary>회고판</summary>
-  <a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">회고판 피그마</a>
+  <summary>회고</summary>
+  <ul>
+    <li><a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">전체 회고 피그마</a></li>
+    <li><a href="https://loinsir.notion.site/5c24246e31b64b0c828e1bfa515946bc?pvs=4">회고록</a></li>
 </details>
 
 ### ⚒️ 기술
