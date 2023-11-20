@@ -14,7 +14,7 @@
     <ul>
       <li><a href="https://loinsir.notion.site/1-f6e976f334bf4632927a2c297d467294?pvs=4">1주차</a></li> 
       <li><a href="https://loinsir.notion.site/2-9eaf3e05be734aa4924a5ddfc3b39e60?pvs=4">2주차</a></li> 
-      <li>3주차</li> 
+      <li><a href="https://loinsir.notion.site/3-b5abaf6e883c41c89a27b4c89a73bc99?pvs=4">3주차</a></li> 
       <li>4주차</li> 
       <li>5주차</li> 
       <li>6주차</li> 
