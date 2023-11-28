@@ -15,19 +15,19 @@
       <li><a href="https://loinsir.notion.site/1-f6e976f334bf4632927a2c297d467294?pvs=4">1주차</a></li> 
       <li><a href="https://loinsir.notion.site/2-9eaf3e05be734aa4924a5ddfc3b39e60?pvs=4">2주차</a></li> 
       <li><a href="https://loinsir.notion.site/3-b5abaf6e883c41c89a27b4c89a73bc99?pvs=4">3주차</a></li> 
-      <li>4주차</li> 
-      <li>5주차</li> 
-      <li>6주차</li> 
+      <li><a href="https://loinsir.notion.site/4-c32dda35548a48b7bc7ba73cbab1d5e6?pvs=4">4주차</a></li> 
+      <li><a href="https://loinsir.notion.site/5-f29385e591794da1aa1ca67e963bbb90?pvs=4">5주차</a></li> 
+      <li><a href="https://loinsir.notion.site/6-27f50a67c7e047eeb368d0c0203ae3c9?pvs=4">6주차</a></li> 
     </ul>
   </details>
 <details>
   <summary>스프린트 회의록</summary>
   <ul>
       <li><a href="https://loinsir.notion.site/_2-c29ec2c0e2b5441991d3dcbfd32d081b?pvs=4">2주차</a></li> 
-      <li>3주차</li> 
-      <li>4주차</li> 
-      <li>5주차</li> 
-      <li>6주차</li> 
+      <li><a href="https://loinsir.notion.site/3-b5abaf6e883c41c89a27b4c89a73bc99?pvs=4">3주차</a></li> 
+      <li><a href="https://loinsir.notion.site/4-a793dd121c144738b1871ff98164a5eb?pvs=4>4주차</a></li> 
+      <li><a href="https://loinsir.notion.site/5-ad5629f40ce641aab8d7625a60ca5adb?pvs=4>5주차</a></li> 
+      <li><a href="https://loinsir.notion.site/6-024082e3147c48a4a6f0229117ef6e79?pvs=4">6주차</a></li> 
   </ul>
 </details>
 <details>
