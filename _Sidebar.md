@@ -36,6 +36,16 @@
     <li><a href="https://www.figma.com/file/AiFmAzWv6eg5LjYGNYbAA1/%ED%9A%8C%EA%B3%A0%ED%8C%90?type=whiteboard&node-id=0%3A1&t=k7vU0hjlbowGubtY-1">전체 회고 피그마</a></li>
     <li><a href="https://loinsir.notion.site/5c24246e31b64b0c828e1bfa515946bc?pvs=4">회고록</a></li>
 </details>
+<details>
+  <summary>멘토링 일지</summary>
+  <ul>
+    <li><a href="https://boostcamp-wm.notion.site/week1-fc9fc6dc6e8b4dde8f11a49323c365c6?pvs=4">1주차</a></li>
+    <li><a href="https://boostcamp-wm.notion.site/week2-7e445df685ad44e4ad0be8c1a36cbf53?pvs=4">2주차</a></li>
+<li><a href="https://boostcamp-wm.notion.site/week3-d784d522b8de42f69edbdcbc40815358?pvs=4">3주차</a></li>
+<li><a href="https://boostcamp-wm.notion.site/week4-39ecfc096aa0495fab0736db5d24f873?pvs=4">4주차</a></li>
+<li><a href="">5주차</a></li>
+<li><a href="">6주차</a></li>
+</details>
 
 ***
 
