@@ -3,6 +3,9 @@
 ### 🗒️ 백로그
 - #### [백로그](https://loinsir.notion.site/8f49fa384c8745bebf8a8831431d665d?v=a5a36d0868904598a38668d7f1473267&pvs=4)
 ***
+### 📑 기획서
+- #### [기획서 피그마](https://www.figma.com/file/wqUKtYD2tqY6qS0TZnw2eO/Layover-UI?type=design&node-id=596%3A5514&mode=design&t=K00zv82JWkeMIojM-1)
+***
 ### 📏 그라운드 룰
 - #### [공통](https://loinsir.notion.site/51835aceabde449a82b56f7c15353a98?pvs=4)
 - #### [Git](https://github.com/boostcampwm2023/iOS09-Layover/wiki/Git-%ED%85%9C%ED%94%8C%EB%A6%BF)
