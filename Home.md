@@ -15,3 +15,18 @@
 - [공통](https://loinsir.notion.site/51835aceabde449a82b56f7c15353a98)
 - [Git](https://github.com/boostcampwm2023/iOS09-Layover/wiki/Git-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [코드 컨벤션](https://loinsir.notion.site/0e53a550f2284b4f95cef4087104a96a?pvs=4)
+
+## 협업 전략
+### git flow 전략 🎃
+- 그룹화로 `BE`와 `iOS` 브랜치 구분
+- `release` (default)
+- `iOS`
+    - `iOS`/dev
+    - `iOS`/feat
+- `BE`
+    - `BE`/dev
+    - `BE`/feat
+
+![깃 플로우](https://github.com/boostcampwm2023/iOS09-Layover/assets/44396392/6ab7693e-52ee-4df2-8b22-ef60dd962ac9)
+
+---
