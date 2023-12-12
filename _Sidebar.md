@@ -55,3 +55,5 @@
 ### ⚒️ 기술
 - [기술적 도전](https://loinsir.notion.site/3316f257915e4edbad0680601260c7e7?pvs=4)
 - [Dev Log](https://loinsir.notion.site/Dev-Log-346d2f9ee4c64869a7a25d350761c4a9?pvs=4)
+
+### git flow 전략 🎃
