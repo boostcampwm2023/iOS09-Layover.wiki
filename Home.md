@@ -1,7 +1,7 @@
 # 🪐 Layover 👨‍🚀
 ## 내 여정의 경유지들을 기록하다, 위치기반 숏폼 플랫폼
 > boostcamp | team iOS09<br>
-개발기간: 2023.11 ~ ing
+개발기간: 2023.11 ~ 2024.02
 
 ![small preview](https://github.com/boostcampwm2023/iOS09-Layover/assets/46420281/ef7347ee-9288-45e8-bc9e-d706eaa232ae)
 
